@@ -41,6 +41,10 @@ adapter-merge-check --help          # or: python -m adapter_merge_check --help
 | `fitted_sum(deltas, X)` |
 | `check_adapters(deltas, inputs, alpha=0.9, eps=1e-3, holdout=0.25, seed=0)` |
 
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
+
 ## When to trust it
 
 Every result from this tool is scoped to the case study's simulation. The docstring below, copied verbatim from the reviewed code, says when to trust it and when not to.
