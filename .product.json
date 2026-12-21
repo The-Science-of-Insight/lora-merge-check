@@ -1,0 +1,17 @@
+{
+ "repo": "adapter-merge-check",
+ "dist": "soi-adapter-merge-check",
+ "tool": "adapter_merge_check",
+ "version": "0.1.0",
+ "domain": "slm",
+ "study_date": "2026-12-11",
+ "slug": "expert-consolidation",
+ "headline": "In a simulated layer, task-distinct unlabeled inputs flag colliding LoRA adapters",
+ "description": "In a simulated layer, task-distinct unlabeled inputs flag colliding LoRA adapters. From a Science of Insight case study.",
+ "topics": [
+  "fine-tuning",
+  "small-language-models",
+  "science-of-insight"
+ ],
+ "case_url": "https://insight.agenticstandardmodel.ai/slm/2026-12-11/case/"
+}
