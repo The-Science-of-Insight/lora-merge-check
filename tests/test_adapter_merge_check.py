@@ -10,7 +10,7 @@ from contextlib import redirect_stdout
 
 import numpy as np
 
-import adapter_merge_check as amc
+import lora_merge_check as amc
 inv = load_study()
 
 

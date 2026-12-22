@@ -19,7 +19,7 @@ import numpy as np
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import bench_case  # noqa: E402
-import adapter_merge_check  # noqa: E402
+import lora_merge_check  # noqa: E402
 
 
 def main(argv=None):
@@ -39,7 +39,7 @@ def main(argv=None):
                 call()
                 times.append(time.perf_counter() - t)
         rows.append({"size": size, "n": n, "median_s": statistics.median(times)})
-    env = {"adapter_merge_check": getattr(adapter_merge_check, "__version__", "0.1.0"), "numpy": np.__version__,
+    env = {"adapter_merge_check": getattr(lora_merge_check, "__version__", "0.1.0"), "numpy": np.__version__,
            "python": platform.python_version(), "machine": f"{platform.system()} {platform.machine()}"}
     print(f"adapter_merge_check {env['adapter_merge_check']}, numpy {env['numpy']}, Python {env['python']}, {env['machine']}\n")
     print("| Input | n | Median time |\n|---|---|---|")

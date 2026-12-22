@@ -1,8 +1,8 @@
-site_name: adapter-merge-check
+site_name: lora-merge-check
 site_description: "In a simulated layer, task-distinct unlabeled inputs flag colliding LoRA adapters"
-site_url: https://the-science-of-insight.github.io/adapter-merge-check/
-repo_url: https://github.com/The-Science-of-Insight/adapter-merge-check
-repo_name: The-Science-of-Insight/adapter-merge-check
+site_url: https://the-science-of-insight.github.io/lora-merge-check/
+repo_url: https://github.com/The-Science-of-Insight/lora-merge-check
+repo_name: The-Science-of-Insight/lora-merge-check
 theme:
   name: material
   features: [content.code.copy]

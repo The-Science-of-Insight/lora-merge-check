@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "soi-adapter-merge-check"
+name = "soi-lora-merge-check"
 version = "0.1.0"
 description = "In a simulated layer, task-distinct unlabeled inputs flag colliding LoRA adapters. From a Science of Insight case study; tested in simulation."
 readme = "README.md"
@@ -28,19 +28,19 @@ dependencies = ["numpy>=1.24"]
 pandas = ["pandas>=1.5"]
 test = ["pytest>=7", "pytest-xdist>=3", "pandas>=1.5"]
 docs = ["mkdocs-material>=9.5"]
-dev = ["soi-adapter-merge-check[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
+dev = ["soi-lora-merge-check[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
 
 [project.scripts]
-adapter-merge-check = "adapter_merge_check.__main__:run"
+lora-merge-check = "lora_merge_check.__main__:run"
 
 [project.urls]
-Homepage = "https://github.com/The-Science-of-Insight/adapter-merge-check"
-Documentation = "https://the-science-of-insight.github.io/adapter-merge-check/"
+Homepage = "https://github.com/The-Science-of-Insight/lora-merge-check"
+Documentation = "https://the-science-of-insight.github.io/lora-merge-check/"
 "Case study" = "https://insight.agenticstandardmodel.ai/slm/2026-12-11/case/"
-Issues = "https://github.com/The-Science-of-Insight/adapter-merge-check/issues"
+Issues = "https://github.com/The-Science-of-Insight/lora-merge-check/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/adapter_merge_check"]
+packages = ["src/lora_merge_check"]
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "benchmarks", "docs", "README.md", "LICENSE", "CHANGELOG.md", "mkdocs.yml"]

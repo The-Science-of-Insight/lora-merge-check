@@ -2,23 +2,23 @@
 import subprocess
 import sys
 
-import adapter_merge_check
+import lora_merge_check
 
 
 def test_imports_from_installed_package():
-    assert "site-packages" in adapter_merge_check.__file__ or "dist-packages" in adapter_merge_check.__file__ or "src" in adapter_merge_check.__file__
+    assert "site-packages" in lora_merge_check.__file__ or "dist-packages" in lora_merge_check.__file__ or "src" in lora_merge_check.__file__
 
 
 def test_docstring_says_when_to_trust_it():
-    doc = (adapter_merge_check.__doc__ or "").lower()
+    doc = (lora_merge_check.__doc__ or "").lower()
     assert len(doc) > 400 and ("trust" in doc or "when not" in doc)
 
 
 def test_version():
-    assert getattr(adapter_merge_check, "__version__", "0.1.0") == "0.1.0"
+    assert getattr(lora_merge_check, "__version__", "0.1.0") == "0.1.0"
 
 
 def test_command_line_help():
-    r = subprocess.run([sys.executable, "-m", "adapter_merge_check", "--help"], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-m", "lora_merge_check", "--help"], capture_output=True, text=True)
     out = (r.stdout + r.stderr).lower()
     assert "usage" in out or "adapter_merge_check" in out

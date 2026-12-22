@@ -1,13 +1,15 @@
-# adapter-merge-check
+# lora-merge-check
 
-[![CI](https://github.com/The-Science-of-Insight/adapter-merge-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/adapter-merge-check/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-adapter-merge-check.svg)](https://pypi.org/project/soi-adapter-merge-check/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/adapter-merge-check/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/lora-merge-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/lora-merge-check/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-lora-merge-check.svg)](https://pypi.org/project/soi-lora-merge-check/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/lora-merge-check/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In a simulated layer, task-distinct unlabeled inputs flag colliding LoRA adapters.**
 
 adapter_merge_check is a Python prototype that takes each adapter's update and a few unlabeled inputs per task for one layer and returns how strongly each adapter fires on other tasks' inputs, three candidate merges with their errors, and warnings. Tested only in simulation, it is a screen to run before merging LoRA adapters; still test the merged model.
+
+In its case study, and in the docstring below, this tool is called `adapter_merge_check`. Import it as `lora_merge_check`.
 
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
 Small-model fine-tuning case study (2026-12-11): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-11/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-11/paper/) ·
@@ -16,7 +18,7 @@ Small-model fine-tuning case study (2026-12-11): [overview](https://insight.agen
 ## Install
 
 ```bash
-pip install soi-adapter-merge-check
+pip install soi-lora-merge-check
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import adapter_merge_check
+import lora_merge_check
 ```
 
 ```bash
-adapter-merge-check --help          # or: python -m adapter_merge_check --help
+lora-merge-check --help          # or: python -m lora_merge_check --help
 ```
 
 | Function |
@@ -40,6 +42,10 @@ adapter-merge-check --help          # or: python -m adapter_merge_check --help
 | `gram_merge(deltas, X, alpha=0.9, eps=1e-3)` |
 | `fitted_sum(deltas, X)` |
 | `check_adapters(deltas, inputs, alpha=0.9, eps=1e-3, holdout=0.25, seed=0)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -124,7 +130,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/adapter-merge-check/](https://the-science-of-insight.github.io/adapter-merge-check/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/lora-merge-check/](https://the-science-of-insight.github.io/lora-merge-check/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

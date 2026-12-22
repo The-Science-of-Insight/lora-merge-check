@@ -1,6 +1,8 @@
 {
- "repo": "adapter-merge-check",
- "dist": "soi-adapter-merge-check",
+ "repo": "lora-merge-check",
+ "dist": "soi-lora-merge-check",
+ "module": "lora_merge_check",
+ "old_repo": "adapter-merge-check",
  "tool": "adapter_merge_check",
  "version": "0.1.0",
  "domain": "slm",

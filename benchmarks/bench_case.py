@@ -1,7 +1,7 @@
 """Benchmark case for adapter_merge_check: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import adapter_merge_check as tool
+import lora_merge_check as tool
 
 SIZES = {"small": 200, "large": 5000}
 
