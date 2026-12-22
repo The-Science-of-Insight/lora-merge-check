@@ -12,8 +12,8 @@ adapter_merge_check is a Python prototype that takes each adapter's update and a
 In its case study, and in the docstring below, this tool is called `adapter_merge_check`. Import it as `lora_merge_check`.
 
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Small-model fine-tuning case study (2026-12-11): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-11/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-11/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/slm/2026-12-11/software/) · [research log](https://insight.agenticstandardmodel.ai/slm/2026-12-11/log/).
+Small-model fine-tuning case study (2026-12-11): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-11/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-11/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/slm/2026-12-11/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/slm/2026-12-11/case/graph/).
 
 ## Install
 
